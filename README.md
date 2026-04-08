@@ -1,16 +1,112 @@
-# React + Vite
+# 🎮 Memory Game — README
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-Frontend-blue) ![Vite](https://img.shields.io/badge/Vite-Build%20Tool-purple) ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow) ![Status](https://img.shields.io/badge/Status-Completed-success)
 
-Currently, two official plugins are available:
+## 🖼 Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A clean emoji-based memory game built to practice **React fundamentals, component architecture, and state management**.
 
-## React Compiler
+> Flip cards, match all emoji pairs, and complete the board in as few moves as possible ✨
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Memory Game Screenshot](https://via.placeholder.com/600x300.png?text=Memory+Game+Preview)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+* 🃏 Flip and match emoji cards
+* 🎯 Game setup form
+* 🏆 Win screen
+* ♿ Accessibility support
+* 🔁 Restart game
+* ⚡ Fast development with Vite
+
+---
+
+## 🛠 Tech Stack
+
+* **React** — component-based UI
+* **Vite** — development server and bundler
+* **JavaScript (ES6+)**
+* **CSS** — styling and layout
+* **html-entities** — emoji decoding
+
+---
+
+## 📁 Project Structure
+
+```text
+src/
+│
+├── App.jsx
+├── main.jsx
+├── index.css
+│
+├── components/
+│   ├── Form.jsx
+│   ├── MemoryCard.jsx
+│   ├── EmojiButton.jsx
+│   ├── GameOver.jsx
+│   └── AssistiveTechInfo.jsx
+```
+
+---
+
+## 🚀 Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+---
+
+## 🧠 How the Project Works
+
+* `App.jsx` manages the main game logic and state.
+* `MemoryCard.jsx` renders the card grid.
+* `EmojiButton.jsx` renders each individual card.
+* `Form.jsx` handles setup options.
+* `GameOver.jsx` shows the win screen.
+
+---
+
+## 💼 Why This Project Matters
+
+* Demonstrates React state management and component communication
+* Conditional rendering and event handling
+* Reusable UI components with accessibility in mind
+* Portfolio-ready code structure and documentation
+
+---
+
+## 📚 What I Learned
+
+* Managing state with `useState` and `useEffect`
+* Component-based architecture and props passing
+* Handling game logic in React
+* Accessibility best practices for screen readers
+* Working with Vite for fast development
+
+---
+
+## 🚀 Future Improvements
+
+* Add timer and move counter ⏱️
+* Add multiple levels of difficulty 🔥
+* Add animations for card flips and matches ✨
+* Store high scores using localStorage 💾
+* Deploy live version for online play 🌐
